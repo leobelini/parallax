@@ -1,7 +1,9 @@
 import fastify from "fastify";
 
 export function createApp() {
-  const app = fastify();
+  const app = fastify({
+    logger: true,
+  });
 
   app.get("/runs", async () => {
     return {
