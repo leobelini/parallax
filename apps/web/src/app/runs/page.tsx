@@ -1,11 +1,13 @@
 import { RunsTable } from "./runs-table";
+import { envVariables } from "../../utils/env";
 
 export default async function RunsPage() {
-  const request = await fetch("http://localhost:4000/runs",{
-    cache: "no-store"
-  })
+  const { API_URL } = envVariables(process.env);
+  const request = await fetch(`${API_URL}/runs`, {
+    cache: "no-store",
+  });
 
-  if(!request.ok) {
+  if (!request.ok) {
     throw new Error("Failed to fetch runs");
   }
   const data = await request.json();
