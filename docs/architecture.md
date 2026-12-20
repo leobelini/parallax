@@ -55,7 +55,7 @@ apps/web ─────┬─► packages/ui        (Design System; não import
 apps/reports ─┤─► packages/core      (cliente HTTP, erros, i18n, telemetria, flags)
               └─► packages/contracts (OpenAPI, tipos, schemas Zod)
 apps/api ─────────► packages/contracts
-tudo ─────────────► packages/config  (eslint, tsconfig)
+tudo ─────────────► packages/config  (configurações compartilhadas, tsconfig)
 ```
 
 Regras de dependência (viram erro de lint na E11):
