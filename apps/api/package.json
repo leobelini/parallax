@@ -9,6 +9,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@parallax/contracts": "workspace:*",
     "fastify": "^5.12.10"
   },
   "devDependencies": {
