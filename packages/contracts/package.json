@@ -2,7 +2,8 @@
   "name": "@parallax/contracts",
   "version": "1.0.0",
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src"
   },
   "private": true,
   "exports": {

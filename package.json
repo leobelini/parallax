@@ -13,6 +13,7 @@
     "build": "turbo run build"
   },
   "devDependencies": {
+    "oxlint": "1.98.0",
     "turbo": "2.11.17"
   }
 }
