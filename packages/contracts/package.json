@@ -1,5 +1,15 @@
 {
   "name": "@parallax/contracts",
   "version": "1.0.0",
-  "private": true
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true,
+  "exports": {
+    "./runs": "./src/runs.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
 }

@@ -2,12 +2,19 @@
   "name": "@parallax/api",
   "version": "1.0.0",
   "private": true,
-  "scripts": {},
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
   "dependencies": {
     "fastify": "^5.12.10"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typescript": "^7.1.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
