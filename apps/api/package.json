@@ -2,6 +2,12 @@
   "name": "@parallax/api",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
+  "scripts": {},
+  "dependencies": {
+    "fastify": "^5.12.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   }
 }
