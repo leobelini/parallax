@@ -59,7 +59,7 @@ O detalhe de cada etapa está em [docs/guide/](docs/guide/README.md).
 ## Status
 
 - `main`: documentação.
-- **E1 (monorepo e lista de runs):** em andamento na branch `e1-monorepo`. Já tem o workspace (`apps/api`, `apps/web`, `packages/contracts`, `packages/config`), o endpoint `GET /runs`, a tela de runs, testes, Oxlint (ADR-0017) e um workflow de CI. O CI no GitHub ainda não foi verificado.
+- **E1 (monorepo e lista de runs):** em andamento na branch `e1-monorepo`. Já tem o workspace (`apps/api`, `apps/web`, `packages/contracts`, `packages/config`), o endpoint `GET /runs`, a tela de runs, testes, Oxlint (ADR-0017) e um workflow de CI (lint, typecheck, test e build), que passou no GitHub Actions na branch `e1-monorepo`.
 
 ## Como rodar (branch `e1-monorepo`)
 
