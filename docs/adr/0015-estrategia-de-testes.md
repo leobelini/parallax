@@ -1,6 +1,6 @@
 # ADR-0015: Estratégia e ferramentas de teste
 
-- **Status:** Aceito
+- **Status:** Aceito; escolha de lint substituída pelo [ADR-0017](0017-oxlint.md)
 - **Etapa:** E1 a E12
 - **Data:** 19/12/2026
 

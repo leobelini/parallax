@@ -6,6 +6,7 @@ Versões consultadas com `npm view <pacote> version` em **19/12/2026**. São a r
 |---|---|---|---|
 | Monorepo | `turbo` | 2.11.17 | E1 |
 | Linguagem | `typescript` | 7.1.2 | E1 |
+| Lint | `oxlint` | 1.98.0 (consultado em 20/12/2026; ainda não configurado) | E1 |
 | Testes | `vitest` / `@vitest/coverage-v8` | 5.1.2 | E1 |
 | Testes | `@testing-library/react` | 16.3.3 | E3 |
 | E2E | `@playwright/test` | 1.66.1 | E7 |
@@ -28,8 +29,7 @@ Versões consultadas com `npm view <pacote> version` em **19/12/2026**. São a r
 | Formulário | `react-hook-form` | 7.94.0 | E6 |
 | OIDC | `openid-client` | 6.9.1 | E7 |
 | OIDC | `jose` | 6.3.1 | E7 |
-| Fronteiras | `eslint-plugin-boundaries` | 7.4.5 | E11 |
-| Fronteiras (alternativa) | `dependency-cruiser` | 18.9.1 | E11 |
+| Fronteiras (alternativas a avaliar) | `eslint-plugin-boundaries` / `dependency-cruiser` | 7.4.5 / 18.9.1; compatibilidade não verificada | E11 |
 | Planilha | `exceljs` | 4.4.0 | E10 |
 | Web Vitals | `web-vitals` | 6.2.3 | E10 |
 | Telemetria | `@opentelemetry/sdk-node` | 0.303.0 | E13 |

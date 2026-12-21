@@ -1,6 +1,6 @@
 # ADR-0009: Fronteiras entre módulos verificadas no lint
 
-- **Status:** Aceito
+- **Status:** Substituído por [ADR-0017](0017-oxlint.md)
 - **Etapa:** E11
 - **Data:** 19/12/2026
 

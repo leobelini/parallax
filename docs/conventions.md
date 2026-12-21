@@ -18,7 +18,7 @@ Todo pacote expõe os mesmos nomes; a raiz roda tudo via Turborepo.
 | Script | O que faz |
 |---|---|
 | `pnpm dev` | sobe web e api em modo desenvolvimento |
-| `pnpm lint` | ESLint (inclui regras de fronteira, a11y, segurança) |
+| `pnpm lint` | Oxlint; cobertura de fronteiras, a11y e segurança a verificar nas respectivas etapas ([ADR-0017](adr/0017-oxlint.md)) |
 | `pnpm typecheck` | `tsc --noEmit` em cada pacote |
 | `pnpm test` | Vitest (unitários e de componente) |
 | `pnpm build` | build de produção de todos os pacotes e apps |
